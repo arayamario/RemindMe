@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Sin esto aparece ícono en el Dock -->
+    <key>LSUIElement</key>
+    <true/>
+
+    <!-- Requerido para UNUserNotificationCenter -->
+    <key>NSUserNotificationsUsageDescription</key>
+    <string>RemindMe necesita enviarte recordatorios periódicos.</string>
+
+    <key>CFBundleIdentifier</key>
+    <string>com.tuapp.remindme</string>
+
+    <key>CFBundleExecutable</key>
+    <string>RemindMe</string>
+
+    <key>CFBundleName</key>
+    <string>RemindMe</string>
+
+    <key>CFBundleDisplayName</key>
+    <string>RemindMe</string>
+
+    <key>CFBundleVersion</key>
+    <string>1</string>
+
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+
+    <key>CFBundleSignature</key>
+    <string>????</string>
+
+    <!-- arm64 nativo M1/M2/M3 -->
+    <key>LSArchitecturePriority</key>
+    <array>
+        <string>arm64</string>
+    </array>
+
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+
+    <!-- Necesario para SMAppService (Launch at Login) -->
+    <key>LSBackgroundOnly</key>
+    <false/>
+</dict>
+</plist>

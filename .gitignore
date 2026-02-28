@@ -1,0 +1,7 @@
+.build/
+*.xcodeproj/
+*.xcworkspace/
+.swiftpm/
+RemindMe.app/
+*.resolved
+.DS_Store

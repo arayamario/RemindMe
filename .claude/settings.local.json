@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(swift build:*)",
+      "Bash(swift:*)",
+      "Bash(xcode-select:*)",
+      "Bash(nm:*)",
+      "Bash(swiftc:*)",
+      "Bash(xcrun:*)",
+      "Bash(xcrun --sdk macosx --show-sdk-path:*)",
+      "Bash(pkill:*)",
+      "Bash(codesign:*)",
+      "Bash(tccutil reset:*)",
+      "Bash(open:*)"
+    ]
+  }
+}
